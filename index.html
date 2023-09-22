@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Girasol con Fondo</title>
+</head>
+<body>
+    <h1>Para ti mi chucurrumin, muaks &#128536;</h1>
+  <canvas id="girasolCanvas" width="400" height="400"></canvas>
+
+  <script>
+    const canvas = document.getElementById('girasolCanvas');
+    const ctx = canvas.getContext('2d');
+
+    // Función para dibujar el fondo
+    function drawBackground() {
+      ctx.fillStyle = 'skyblue'; // Color de fondo
+      ctx.fillRect(0, 0, canvas.width, canvas.height); // Dibuja un rectángulo que cubre todo el lienzo
+    }
+
+    // Función para dibujar el centro del girasol
+    function drawCenter() {
+      ctx.fillStyle = 'yellow';
+      ctx.beginPath();
+      ctx.arc(200, 200, 40, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Función para dibujar un pétalo de girasol
+    function drawPetal() {
+      const angle = (petaloIndex * 30) * (Math.PI / 180);
+      const x = 200 + Math.cos(angle) * 60;
+      const y = 200 + Math.sin(angle) * 60;
+
+      ctx.fillStyle = 'orange';
+      ctx.beginPath();
+      ctx.arc(x, y, 20, 0, Math.PI * 2);
+      ctx.fill();
+
+      petaloIndex++;
+
+      if (petaloIndex < totalPetals) {
+        setTimeout(drawPetal, 500); // Ajusta el tiempo de retraso (en milisegundos) entre pétalos
+      } else {
+        // Cuando se dibujan todos los pétalos, dibuja el tallo
+        drawStem();
+      }
+    }
+
+    // Función para dibujar el tallo
+    function drawStem() {
+      ctx.fillStyle = 'green';
+      ctx.fillRect(195, 250, 10, 100); // Dibuja un rectángulo como tallo
+    }
+
+    // Dibuja el fondo primero
+    drawBackground();
+
+    let petaloIndex = 0;
+    const totalPetals = 12;
+
+    // Dibuja el centro del girasol primero
+    drawCenter();
+
+    // Comienza a dibujar los pétalos uno por uno después de un retraso inicial
+    setTimeout(drawPetal, 1000); // Comienza después de 1 segundo (1000 ms)
+  </script>
+</body>
+</html>
