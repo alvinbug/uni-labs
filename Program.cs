@@ -6,3 +6,7 @@ Console.WriteLine("Somos sernior");
 Console.WriteLine("hola mundo!");
 
 Console.WriteLine("Mariscada");
+
+
+//Otro console
+Console.WriteLine("Hola haciendo pruebas");
