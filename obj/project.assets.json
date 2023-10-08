@@ -8,19 +8,19 @@
     "net7.0": []
   },
   "packageFolders": {
-    "C:\\Users\\chafm\\.nuget\\packages\\": {}
+    "C:\\Users\\Walter\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\chafm\\OneDrive\\Escritorio\\UNIVO\\Ciclo 02-2023\\programacion de computadoras\\proyecto\\Equipo4-Calculadora-1\\Equipo4-Calculadora.csproj",
+      "projectUniqueName": "C:\\Users\\Walter\\Desktop\\prueba4\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
       "projectName": "Equipo4-Calculadora",
-      "projectPath": "C:\\Users\\chafm\\OneDrive\\Escritorio\\UNIVO\\Ciclo 02-2023\\programacion de computadoras\\proyecto\\Equipo4-Calculadora-1\\Equipo4-Calculadora.csproj",
-      "packagesPath": "C:\\Users\\chafm\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\chafm\\OneDrive\\Escritorio\\UNIVO\\Ciclo 02-2023\\programacion de computadoras\\proyecto\\Equipo4-Calculadora-1\\obj\\",
+      "projectPath": "C:\\Users\\Walter\\Desktop\\prueba4\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
+      "packagesPath": "C:\\Users\\Walter\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Walter\\Desktop\\prueba4\\Equipo4-Calculadora\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\chafm\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Walter\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net7.0"
