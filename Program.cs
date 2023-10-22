@@ -120,3 +120,5 @@ namespace Lab2
     }
 }
 
+
+// AUTOEVALUACION 10 / 10 ALVIN ROSALES - U20230560
