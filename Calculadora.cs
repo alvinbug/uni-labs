@@ -11,15 +11,15 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
 
             do
             {
-                Console.WriteLine("-------------------------");
-                Console.WriteLine("Calculadora");
-                Console.WriteLine("Seleccione una operación:");
+                Console.WriteLine("-------------------------------------------");
+                Console.WriteLine("Calculadora Cientifica");
+                Console.WriteLine("Seleccione la  opcion que desea realizar (1-5):");
                 Console.WriteLine("1. Suma");
                 Console.WriteLine("2. Resta");
                 Console.WriteLine("3. Multiplicación");
                 Console.WriteLine("4. División");
                 Console.WriteLine("5. Salir");
-                Console.WriteLine("-------------------------");
+                Console.WriteLine("--------------------------------------------");
 
                 if (int.TryParse(Console.ReadLine(), out opcion))
                 {
