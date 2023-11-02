@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\PRIMER-AÑO\\UNIVO-02-2023\\Programación estructurada\\GroupProject - Calculator - Terminal\\Equipo4-Calculadora\\Equipo4-Calculadora-1\\Equipo4-Calculadora.csproj",
+      "projectUniqueName": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\PRIMER-AÑO\\UNIVO-02-2023\\Programación estructurada\\GroupProject - Calculator - Terminal\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
       "projectName": "Equipo4-Calculadora",
-      "projectPath": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\PRIMER-AÑO\\UNIVO-02-2023\\Programación estructurada\\GroupProject - Calculator - Terminal\\Equipo4-Calculadora\\Equipo4-Calculadora-1\\Equipo4-Calculadora.csproj",
+      "projectPath": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\PRIMER-AÑO\\UNIVO-02-2023\\Programación estructurada\\GroupProject - Calculator - Terminal\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
       "packagesPath": "C:\\Users\\ezequ\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\PRIMER-AÑO\\UNIVO-02-2023\\Programación estructurada\\GroupProject - Calculator - Terminal\\Equipo4-Calculadora\\Equipo4-Calculadora-1\\obj\\",
+      "outputPath": "C:\\Users\\ezequ\\OneDrive\\Escritorio\\UNIVO\\PRIMER-AÑO\\UNIVO-02-2023\\Programación estructurada\\GroupProject - Calculator - Terminal\\Equipo4-Calculadora\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ezequ\\AppData\\Roaming\\NuGet\\NuGet.Config"
