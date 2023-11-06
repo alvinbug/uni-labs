@@ -8,19 +8,19 @@
     "net7.0": []
   },
   "packageFolders": {
-    "C:\\Users\\consu\\.nuget\\packages\\": {}
+    "C:\\Users\\chafm\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\consu\\Desktop\\Equipo4 Calculadora\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
+      "projectUniqueName": "C:\\Users\\chafm\\OneDrive\\Escritorio\\UNIVO\\Ciclo 02-2023\\estructura de datos\\proyecto\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
       "projectName": "Equipo4-Calculadora",
-      "projectPath": "C:\\Users\\consu\\Desktop\\Equipo4 Calculadora\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
-      "packagesPath": "C:\\Users\\consu\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\consu\\Desktop\\Equipo4 Calculadora\\Equipo4-Calculadora\\obj\\",
+      "projectPath": "C:\\Users\\chafm\\OneDrive\\Escritorio\\UNIVO\\Ciclo 02-2023\\estructura de datos\\proyecto\\Equipo4-Calculadora\\Equipo4-Calculadora.csproj",
+      "packagesPath": "C:\\Users\\chafm\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\chafm\\OneDrive\\Escritorio\\UNIVO\\Ciclo 02-2023\\estructura de datos\\proyecto\\Equipo4-Calculadora\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\consu\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\chafm\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net7.0"
@@ -59,7 +59,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.403\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
       }
     }
   }

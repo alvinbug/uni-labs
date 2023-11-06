@@ -23,15 +23,39 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
 
                 if (int.TryParse(Console.ReadLine(), out opcion))
                 {
-        
+                    
+                    switch (opcion)
+                    {
+                        case 1:
+                            
+                            break;
+                        case 2:
+                            
+                            break;
+                        case 3:
+                            
+                            break;
+                        case 4:
+                            
+                            break;
+                        case 5:
+                            break;
+                        default:
+                            Console.ForegroundColor = ConsoleColor.Red;
+                            Console.WriteLine("Opción no válida.");
+                            Console.ResetColor();
+                            break;
+                    }
                 }
+                else
+                {
+                    Console.WriteLine("\n Entrada no valida ingrese un numero valido ");
+                }
+
+                
             } while (opcion != 5);
-
-
-
-
-
-
+            
+            
 
 
 
