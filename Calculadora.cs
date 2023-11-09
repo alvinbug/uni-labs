@@ -23,22 +23,23 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
 
                 if (int.TryParse(Console.ReadLine(), out opcion))
                 {
-                    
+
                     switch (opcion)
                     {
                         case 1:
                             RealizarSuma();
                             break;
                         case 2:
-                            
+                            RealizarResta();
                             break;
                         case 3:
-                            
+
                             break;
                         case 4:
-                            
+
                             break;
                         case 5:
+                            Console.WriteLine("Saliendo del programa, regresa pronto!!!!!");
                             break;
                         default:
                             Console.ForegroundColor = ConsoleColor.Red;
@@ -51,17 +52,7 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
                 {
                     Console.WriteLine("\n Entrada no valida ingrese un numero valido ");
                 }
-
-                
             } while (opcion != 5);
-            
-            
-
-
-
-
-
-
         }
 
         static void RealizarSuma()
@@ -79,5 +70,20 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
 
             Console.WriteLine($"Resultado: {num1} + {num2} = {resultado}");
         }
+
+        static void RealizarResta()
+        {
+            Console.WriteLine("Ingrese el primer numero: ");
+            double num1 = Convert.ToDouble(Console.ReadLine());
+
+            Console.WriteLine("Ingrese el segundo numero: ");
+            double num2 = Convert.ToDouble(Console.ReadLine());
+
+            double resultado = num1 - num2;
+
+            Console.WriteLine($"Resultado: {num1} - {num2} = {resultado}");
+
+        }
+
     }
 }
