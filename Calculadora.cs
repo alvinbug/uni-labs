@@ -27,7 +27,7 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
                     switch (opcion)
                     {
                         case 1:
-                            
+                            RealizarSuma();
                             break;
                         case 2:
                             
@@ -62,6 +62,22 @@ namespace CalculadoraAritmetica //EQUIPO #4 ALVIN ROSALES - U20230560, STEVEN MO
 
 
 
+        }
+
+        static void RealizarSuma()
+        {
+            Console.ForegroundColor = ConsoleColor.Blue;
+            Console.Write("Ingrese el primer número: ");
+            Console.ResetColor();
+
+            double num1 = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write("Ingrese el segundo número: ");
+            double num2 = Convert.ToDouble(Console.ReadLine());
+
+            double resultado = num1 + num2;
+
+            Console.WriteLine($"Resultado: {num1} + {num2} = {resultado}");
         }
     }
 }
