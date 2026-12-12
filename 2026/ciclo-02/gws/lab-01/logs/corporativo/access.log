@@ -1,0 +1,8 @@
+172.19.0.1 - - [19/Aug/2026:20:17:44 +0000] "GET / HTTP/1.1" 200 1392 "-" "curl/8.21.0"
+172.19.0.1 - - [19/Aug/2026:20:18:41 +0000] "GET / HTTP/1.1" 200 1392 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
+172.19.0.1 - - [19/Aug/2026:20:18:41 +0000] "GET /style.css HTTP/1.1" 200 1508 "http://localhost:8080/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
+172.19.0.1 - - [19/Aug/2026:20:18:41 +0000] "GET /script.js HTTP/1.1" 200 351 "http://localhost:8080/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
+172.19.0.1 - - [19/Aug/2026:20:18:41 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://localhost:8080/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
+172.19.0.1 - - [19/Aug/2026:20:29:51 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
+172.19.0.1 - - [19/Aug/2026:20:29:51 +0000] "GET /style.css HTTP/1.1" 304 0 "http://localhost:8080/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
+172.19.0.1 - - [19/Aug/2026:20:29:51 +0000] "GET /script.js HTTP/1.1" 304 0 "http://localhost:8080/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0"
