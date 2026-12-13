@@ -1,0 +1,10 @@
+Integrantes:
+
+Alvin Ezequiel Rosales Hernández - U20230560 - ENTIDAD ALUMNOS
+Ana Raquel Mejía Flores - U20230815 - ENTIDAD PROFESOR
+Oscar Adonay García Zeledon - U20210160 - ENTIDAD DIRECTOR
+
+
+
+Enlace del repo:
+https://github.com/AlvinRHD/gestionEscuelaPOO.git
