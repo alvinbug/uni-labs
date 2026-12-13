@@ -1,0 +1,22 @@
+Parte 1: Interfaz de Usuario (Raquel)
+Un miembro de nuestro grupo se encargará de diseñar y crear la interfaz de usuario de nuestra calculadora. 
+Esto implica la presentación de mensajes en la consola, la solicitud de entrada al usuario y la visualización del resultado. 
+Esta parte se encarga de crear una experiencia amigable podríamos decir, para el usuario al interactuar con la calculadora.
+
+Parte 2: Lógica de Cálculo (Jorge)
+Otro miembro de nuestro grupo asumirá la responsabilidad de implementar la lógica de cálculo de la calculadora. 
+Esto implica la programación de las operaciones matemáticas básicas, es decir, la suma (+), resta (-), multiplicación (*) y división (/). 
+Además, se encargará de gestionar posibles errores, como la división por cero, para que nuestra calculadora sea precisa y confiable en sus resultados y que cualquier usuario pueda utilizarla sin ningún problema.
+
+Parte 3: Entrada de Datos (Steven)
+Un miembro más se ocupará de manejar la entrada de datos proporcionada por el usuario. 
+Esto incluye la lectura de números y operadores ingresados por el usuario desde la consola. 
+Esta parte garantizará que la información ingresada sea válida y esté disponible para su posterior procesamiento por la lógica de cálculo.
+
+Parte 4: Manejo del Flujo Principal (Alvin)
+Un cuarto miembro de nuestro grupo se encargará del flujo principal del programa. 
+Esto implica definir la estructura general del programa, como la secuencia en la que se ejecutan las acciones y cómo se gestionan los casos no válidos. 
+Esta parte garantizará que todas las partes del programa trabajen juntas de manera coherente y proporcionará una experiencia de usuario fluida.
+
+Cada uno de nosotros se enfocará en su tarea asignada para contribuir al éxito general de la calculadora y asegurarnos de que funcione de manera eficiente y sin problemas. 
+Luego, integraremos nuestras partes individuales para completar el proyecto colaborativo.
