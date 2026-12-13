@@ -1,8 +1,8 @@
 <?php
-$valor=$_POST['seleccion'];
-if( $valor == 0){
+$valor = $_POST['seleccion'];
+if ($valor == 0) {
     echo "Seleccione una opción valida";
-}else {
-    echo "El valor seleccionado es: ".$valor;
+} else {
+    echo "<h1>LA RESPUESTA ES: </h1>";
+    echo "El valor seleccionado es: " . $valor;
 }
-?>
