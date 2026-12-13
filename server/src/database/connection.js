@@ -1,6 +1,6 @@
-import { Sequelize } from 'sequelize'
+import  Sequelize  from 'sequelize'
 
-const sequelize = new Sequelize('dbblog', 'root', '', {
+const sequelize = new Sequelize('dbblog', 'root', 'witty', {
     host: 'localhost',
     dialect: 'mysql',
 })
