@@ -1,0 +1,11 @@
+# TechSolutions S.A. - Tienda Virtual
+RewriteEngine On
+
+# Evitar listado de directorios
+Options -Indexes
+
+# Página de error personalizada
+ErrorDocument 404 /index.html
+
+# Cabecera personalizada para identificar el sitio
+Header set X-Site "TiendaVirtual-TechSolutions"

@@ -1,0 +1,50 @@
+services:
+  corporativo:
+    build: ./corporativo
+    container_name: corporativo
+    ports:
+      - "8080:80"
+    networks:
+      - red-nginx
+    volumes:
+      - volumen-nginx:/usr/share/nginx/html
+      - ./logs/corporativo:/var/log/nginx
+    restart: unless-stopped
+
+  tienda:
+    build: ./tienda
+    container_name: tienda
+    ports:
+      - "8081:80"
+    networks:
+      - red-apache
+    volumes:
+      - volumen-apache1:/usr/local/apache2/htdocs
+      - ./logs/tienda:/usr/local/apache2/logs
+    restart: unless-stopped
+
+  blog:
+    build: ./blog
+    container_name: blog
+    ports:
+      - "8082:80"
+    networks:
+      - red-apache
+    volumes:
+      - volumen-apache2:/usr/local/apache2/htdocs
+      - ./logs/blog:/usr/local/apache2/logs
+    restart: unless-stopped
+
+networks:
+  red-nginx:
+    external: true
+  red-apache:
+    external: true
+
+volumes:
+  volumen-nginx:
+    external: true
+  volumen-apache1:
+    external: true
+  volumen-apache2:
+    external: true
